@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/*
+ * Identidade do Vitrine Falsa — "shopping à noite em dezembro":
+ * tinta roxa profunda, letreiro âmbar, rosa de anúncio e menta de
+ * "compra segura". Paleta própria do jogo: nada da marca Armadaine
+ * (navy/teal/âmbar institucional) nem do projeto-modelo (verde-folha/
+ * coral/areia). Aqui o âmbar é neon de vitrine, sobre roxo-noite.
+ */
+@theme {
+  --color-noite-950: #120b21;
+  --color-noite-900: #171126;
+  --color-noite-800: #221738;
+  --color-noite-700: #2f2050;
+  --color-papel-50: #f7f2ff;
+  --color-papel-100: #efe9fb;
+  --color-papel-200: #ddd0f2;
+  --color-letreiro-400: #ffc233;
+  --color-letreiro-500: #ffb703;
+  --color-letreiro-600: #e09a00;
+  --color-anuncio-500: #ff4d6d;
+  --color-anuncio-600: #e02e52;
+  --color-anuncio-100: #ffe0e8;
+  --color-seguro-500: #2ec4a6;
+  --color-seguro-700: #14755f;
+  --color-seguro-100: #d7f5ec;
+  --font-display: "Archivo Variable", "Arial Black", sans-serif;
+  --font-sans: "Work Sans Variable", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, monospace;
+}
+
+html { background-color: #120b21; }
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(ellipse 70% 40% at 85% -5%, rgba(255, 77, 109, 0.22), transparent 70%),
+    radial-gradient(ellipse 60% 38% at 8% 0%, rgba(255, 183, 3, 0.16), transparent 70%),
+    #120b21;
+  color: #f7f2ff;
+  min-height: 100vh;
+}
+
+/* Foco visível forte em tudo que é interativo (acessibilidade). */
+:focus-visible {
+  outline: 3px solid #ffc233;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* Letreiro de vitrine: brilho suave, sem piscar (respeita reduced-motion). */
+.letreiro {
+  text-shadow: 0 0 18px rgba(255, 183, 3, 0.45), 0 0 42px rgba(255, 77, 109, 0.25);
+}
+
+/* Cartão da "loja" investigada: papel claro sobre a noite. */
+.vitrine {
+  background: linear-gradient(180deg, #f7f2ff 0%, #efe9fb 100%);
+  color: #221738;
+  border: 3px solid #ffb703;
+  border-radius: 20px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* Barra de endereço do navegador fictício. */
+.barra-endereco {
+  background: #221738;
+  color: #efe9fb;
+  border-radius: 12px;
+  font-family: var(--font-mono);
+}
+
+/* Selo de desconto girado, como etiqueta de vitrine. */
+.etiqueta {
+  transform: rotate(-6deg);
+  box-shadow: 0 6px 18px rgba(224, 46, 82, 0.4);
+}
+
+.pista {
+  border: 2px solid #ddd0f2;
+  border-radius: 16px;
+  background: #ffffff;
+  transition: border-color 120ms ease, transform 120ms ease;
+}
+.pista:hover { border-color: #ffb703; }
+.pista.classificada-golpe { border-color: #e02e52; background: #fff5f7; }
+.pista.classificada-ok { border-color: #2ec4a6; background: #f2fbf8; }
+
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.surgir { animation: surgir 260ms ease both; }
