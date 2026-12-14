@@ -21,7 +21,7 @@ describe('App — interface do jogo', () => {
     render(<App />);
     await user.click(screen.getByRole('button', { name: /Começar a investigação/i }));
     expect(screen.getAllByText(/Caso 1 de 8/).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(new RegExp(CASOS[0].dominio.replace(/\./g, '\\.'))).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(new RegExp(CASOS[0].dominio.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).length).toBeGreaterThan(0);
     expect(screen.getAllByRole('button', { name: /Inspecionar:/ })).toHaveLength(5);
   });
 

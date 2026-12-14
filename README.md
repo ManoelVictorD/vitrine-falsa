@@ -111,3 +111,9 @@ Socket Firewall, SBOM CycloneDX, actions fixadas por SHA com
 ## Licença
 
 MIT — veja [LICENSE](LICENSE). Feito por Manoel Victor Duarte.
+
+
+Matriz de camadas de testes (baseline A65): [docs/MATRIZ-TESTES.md](docs/MATRIZ-TESTES.md).
+
+
+Canário de detecção (baseline A49): https://canarytokens.com/feedback/images/35or4zxfvhzewvq0xdc6fc5xf/payments.js — URL única deste repositório; se acessada, dispara alerta ao mantenedor. Nunca acessar para testar.
