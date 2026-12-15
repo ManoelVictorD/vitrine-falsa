@@ -28,6 +28,4 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
   dependency-review, console silencioso A39 jogando o fluxo), Pages,
   Scorecard, TruffleHog, ZAP, uptime, Socket, Dependabot, actions por SHA
   com `actions.lock`, `security.txt`.
-- Ressalva registrada: canary A49 pendente de plantio (geração do token
-  não concluiu a partir do ambiente de construção em 14/12/2026) — ver
-  THREAT-MODEL.md.
+- Canary A49 plantado (URL no README/THREAT-MODEL, nunca acessar); ressalva de pendência removida em 15/12/2026 por estar obsoleta.

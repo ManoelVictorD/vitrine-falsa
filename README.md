@@ -101,12 +101,7 @@ Socket Firewall, SBOM CycloneDX, actions fixadas por SHA com
 `actions.lock`. Detalhes em [SECURITY.md](SECURITY.md) e
 [THREAT-MODEL.md](THREAT-MODEL.md).
 
-- **Canary token (A49):** pendente de plantio neste repositório — a
-  geração do token foi tentada na publicação (14/12/2026) e o serviço de
-  geração não respondeu a partir do ambiente de construção; nenhuma URL
-  de canário de outro projeto foi reutilizada. O plantio (URL https
-  neste README + THREAT-MODEL, nunca acessada por nós) fica registrado
-  como item aberto no THREAT-MODEL até a geração concluir.
+- **Canary token (A49):** plantado — URL única registrada no fim deste README e no THREAT-MODEL (nunca acessar para testar). Ressalva de pendência removida em 15/12/2026 (estava obsoleta).
 
 ## Licença
 

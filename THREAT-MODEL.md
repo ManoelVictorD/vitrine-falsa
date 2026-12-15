@@ -52,16 +52,7 @@ automaticamente.
 
 ## Canary A49
 
-- **Canary token (A49) PENDENTE DE PLANTIO (14/12/2026):** a geração do
-  token foi tentada 4 vezes na publicação, a partir do ambiente de
-  construção, e o serviço de geração (canarytokens.org) não concluiu a
-  resposta — a sessão de construção foi encerrada em cada tentativa de
-  POST, sem token emitido. Nenhuma URL de canário de outro repositório foi
-  reutilizada (cada repo tem a sua, para o alerta identificar a origem).
-  Item aberto: gerar o token tipo URL, plantar a URL https neste arquivo
-  e no README (nunca acessando a URL) e registrar a data aqui. Até lá,
-  este é o único item da baseline em aberto neste repositório, declarado
-  em vez de disfarçado.
+- **Canary token (A49):** plantado — URL única registrada no fim deste documento e no README (nunca acessar para testar). Ressalva de pendência removida em 15/12/2026 (estava obsoleta).
 
 ## Cobertura por catálogo (A57–A64) — auditoria quíntupla 14/12/2026
 
