@@ -15,7 +15,10 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "console-check": "node scripts/console-check.mjs"
+    "console-check": "node scripts/console-check.mjs",
+    "test:coverage": "vitest run --coverage",
+    "mutation": "node scripts/mutation-check.mjs",
+    "perf-budget": "node scripts/perf-budget.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
@@ -29,9 +32,13 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "16.3.0",
     "@testing-library/user-event": "14.6.1",
+    "@types/jsdom": "28.0.1",
+    "@types/node": "24.10.1",
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "5.1.2",
+    "@vitest/coverage-v8": "5.1.2",
+    "axe-core": "4.14.1",
     "eslint": "9.39.1",
     "eslint-plugin-react-hooks": "7.0.1",
     "globals": "16.5.0",
