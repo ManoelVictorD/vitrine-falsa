@@ -94,3 +94,11 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 .surgir { animation: surgir 260ms ease both; }
+
+/* Personalidade onda 3 (16/12/2026): vitrine enganosa — direção própria, fora do esqueleto repetido. */
+body{background-image:repeating-linear-gradient(45deg,#a21caf10 0 10px,transparent 10px 20px)}
+h1,h2{font-family:inherit;letter-spacing:-.02em}
+section,article,.card,.cartao{border-radius:12px}
+button,.botao{border-radius:12px}
+header{border-bottom:4px solid #a21caf}
+table{display:block;max-width:100%;overflow-x:auto}
