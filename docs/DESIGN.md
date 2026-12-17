@@ -36,3 +36,22 @@ topo. Resultado: desktop: HTTP 200, 5 elementos interativos, foco de teclado em 
 | WCAG 2.2 AA (contraste, foco visível, alvo de toque) | Foco de teclado e responsivo de uso verificados no roteiro AUD-03 | Roteiro acima: foco alcançável, overflow zero nos 3 viewports |
 | Material do domínio do produto (documento/objeto real que o usuário reconhece) | Metáfora visual tirada desse material, não de template de dashboard | Motivo visível na primeira tela da folha de contato |
 | Referência genérica de dashboard SaaS (sidebar + KPI cards copiados) | Rejeitada como arquétipo | Composição própria registrada acima; vizinhos nomeados sem cópia de molde |
+
+## Matriz de cobertura e cadeia de estudo (A107–A109, 17/12/2026)
+
+| Superfície | Contemplado | Inserido agora |
+|---|---|---|
+| Código limpo | eslint + typecheck no CI, sem TODO órfão, sem monolito >800 | teto axe zerado via QA visual |
+| Design/QA | identidade letreiro neon, estados vazio/erro | carregando (boot), screenshot 1440/768/390, axe critical/serious = 0, console-zero, baseline visual no CI |
+| Testes antecipatórios | fuzz/adversarial existentes | metamórfico, golden e combinatorial em `tests/antecipatorios.test.ts` |
+
+Cadeia referência → decisão → evidência:
+- Referência: arsenal §3/§6 (a11yproject — contraste AA e foco visível;
+  shadcn/ui — componentes próprios acessíveis; @chase.h.ai — fugir do
+  visual genérico de IA) e conhecimento-engenharia (testes por superfície).
+- Decisão: preservar a identidade "vitrine à noite" (letreiro neon,
+  etiqueta de desconto girada), remover a camada parametrizada da onda 3
+  que brigava com ela, e provar estados/axe/console no navegador real.
+- Evidência: `scripts/qa-visual.mjs` no CI (job qa-visual), baseline
+  `tests/visual/baseline-desktop.png`, screenshots olhados nos 3
+  viewports e suíte antecipatória verde.

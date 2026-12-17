@@ -1,0 +1,57 @@
+{
+  "dir": "dist",
+  "base": "/vitrine-falsa/",
+  "toolsDir": ".",
+  "baseline": "tests/visual/baseline-desktop.png",
+  "maxDiffRatio": 0.045,
+  "estados": {
+    "carregando": {
+      "atrasarPadrao": "**/*.js"
+    },
+    "vazio": {
+      "passos": [
+        {
+          "clicarTexto": "Recordes",
+          "papel": "tab"
+        },
+        {
+          "esperaTexto": "Nenhum recorde ainda"
+        }
+      ]
+    },
+    "erro": {
+      "passos": [
+        {
+          "clicarTexto": "Começar a investigação"
+        },
+        {
+          "clicarTexto": "Inspecionar:"
+        },
+        {
+          "clicarTexto": "Sinal de golpe",
+          "indice": 0
+        },
+        {
+          "clicarTexto": "Inspecionar:"
+        },
+        {
+          "clicarTexto": "Sinal de golpe",
+          "indice": 1
+        },
+        {
+          "clicarTexto": "Inspecionar:"
+        },
+        {
+          "clicarTexto": "Sinal de golpe",
+          "indice": 2
+        },
+        {
+          "clicarTexto": "Loja legítima"
+        },
+        {
+          "esperaTexto": "Veredito errado|Era golpe"
+        }
+      ]
+    }
+  }
+}

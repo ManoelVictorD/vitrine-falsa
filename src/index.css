@@ -19,7 +19,7 @@
   --color-letreiro-500: #ffb703;
   --color-letreiro-600: #e09a00;
   --color-anuncio-500: #ff4d6d;
-  --color-anuncio-600: #e02e52;
+  --color-anuncio-600: #c81e42;
   --color-anuncio-100: #ffe0e8;
   --color-seguro-500: #2ec4a6;
   --color-seguro-700: #14755f;
@@ -95,10 +95,10 @@ body {
 }
 .surgir { animation: surgir 260ms ease both; }
 
-/* Personalidade onda 3 (16/12/2026): vitrine enganosa — direção própria, fora do esqueleto repetido. */
-body{background-image:repeating-linear-gradient(45deg,#a21caf10 0 10px,transparent 10px 20px)}
-h1,h2{font-family:inherit;letter-spacing:-.02em}
-section,article,.card,.cartao{border-radius:12px}
-button,.botao{border-radius:12px}
-header{border-bottom:4px solid #a21caf}
-table{display:block;max-width:100%;overflow-x:auto}
+/* Refinamento de personalidade (17/12/2026): letreiro de vitrine à
+   noite — brilho neon contido no título, faixa de anúncio sob o
+   cabeçalho e vidro da vitrine nos cartões. Substitui a camada
+   parametrizada da onda 3 (diagonais magenta fora da identidade). */
+.letreiro { text-shadow: 0 0 18px rgba(255, 194, 51, 0.35), 0 0 42px rgba(255, 77, 109, 0.25); }
+header { border-bottom: 3px solid rgba(255, 194, 51, 0.55); padding-bottom: 1.25rem; }
+.vitrine { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.65); }

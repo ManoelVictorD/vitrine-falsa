@@ -38,6 +38,7 @@ export default function App() {
   const [placar, setPlacar] = useState<Recorde[]>(() => lerPlacar());
   const [nome, setNome] = useState('');
   const [salvo, setSalvo] = useState(false);
+  const [erroNome, setErroNome] = useState('');
   const [anuncio, setAnuncio] = useState('');
   const tituloRef = useRef<HTMLHeadingElement>(null);
 
@@ -96,6 +97,11 @@ export default function App() {
   }
 
   function salvarRecorde() {
+    if (!nome.trim()) {
+      setErroNome('Escreva seu nome para salvar o recorde — ou investigue de novo sem salvar.');
+      return;
+    }
+    setErroNome('');
     const novo = adicionarRecorde(placar, {
       nome,
       pontos: jogo.pontos,
@@ -133,7 +139,7 @@ export default function App() {
         </p>
       </header>
 
-      <nav aria-label="Seções do jogo" className="mt-8 flex flex-wrap justify-center gap-2">
+      <nav role="tablist" aria-label="Seções do jogo" className="mt-8 flex flex-wrap justify-center gap-2">
         {ABAS.map((a) => (
           <button
             key={a.id}
@@ -316,6 +322,9 @@ export default function App() {
                 </form>
               ) : (
                 <p className="mt-6 text-center font-bold text-seguro-700">Recorde salvo — veja na aba Recordes.</p>
+              )}
+              {erroNome && !salvo && (
+                <p role="alert" className="mt-3 text-center text-sm font-bold text-anuncio-600">{erroNome}</p>
               )}
 
               <button

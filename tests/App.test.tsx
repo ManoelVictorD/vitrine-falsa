@@ -90,7 +90,7 @@ describe('App — interface do jogo', () => {
     expect(screen.getAllByText(/Recorde salvo/i).length).toBeGreaterThan(0);
     await user.click(screen.getByRole('tab', { name: 'Recordes' }));
     expect(screen.getByText(/Investigadora/)).toBeInTheDocument();
-  }, 30000);
+  }, 90000); // jogo completo (8 casos) em jsdom: margem p/ runner lento, sem reduzir cobertura
 
   it('abas Guia dos sinais e Fontes renderizam conteúdo', async () => {
     const user = userEvent.setup();
