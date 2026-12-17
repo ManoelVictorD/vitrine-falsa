@@ -55,3 +55,17 @@ Cadeia referência → decisão → evidência:
 - Evidência: `scripts/qa-visual.mjs` no CI (job qa-visual), baseline
   `tests/visual/baseline-desktop.png`, screenshots olhados nos 3
   viewports e suíte antecipatória verde.
+
+
+## Arsenal 17/12 — referência → decisão → evidência
+
+Varredura 345→374 (`aplicacao-arsenal-2026-12-17.md`): só referência
+pertinente ao tipo entra; watchlist sem licença não é referência.
+
+| Referência | Decisão neste projeto | Evidência |
+|---|---|---|
+| mocasus/unprompted (arquétipo nomeado + anti-slop) | arquétipo do domínio nomeado antes do acabamento; screenshot 3 viewports olhado reprova genérico | prova: QA visual/axe/console no CI + screenshots olhados (grupo7.md) |
+| style-dictionary + terrazzo (token fonte única/DTCG) | tokens CSS custom properties como fonte única da identidade; nenhum hex solto de outra paleta | prova: QA visual/axe/console no CI + screenshots olhados (grupo7.md) |
+| beautiful-web-type + brand-identity-skill | tipografia display própria do domínio com prova visual desktop/mobile | prova: QA visual/axe/console no CI + screenshots olhados (grupo7.md) |
+| frankxai/awesome-motion-design-agent-skills | letreiro neon contido, sem motion que distraia da investigação | prova: QA visual/axe/console no CI + screenshots olhados (grupo7.md) |
+| darkroomengineering/satus | estudado como estrutura; identidade própria de vitrine, nada copiado | prova: QA visual/axe/console no CI + screenshots olhados (grupo7.md) |
