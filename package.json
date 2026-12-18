@@ -19,7 +19,9 @@
     "test:coverage": "vitest run --coverage",
     "mutation": "node scripts/mutation-check.mjs",
     "perf-budget": "node scripts/perf-budget.mjs",
-    "qa:visual": "node scripts/qa-visual.mjs"
+    "qa:visual": "node scripts/qa-visual.mjs",
+    "teclado-check": "node scripts/teclado-check.mjs",
+    "format-check": "node scripts/format-check.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
