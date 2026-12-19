@@ -22,6 +22,10 @@ empresa por trás da loja, avaliações, pressão, entrega — marca cada uma
 como *sinal de golpe* ou *parece normal*, dá o veredito e lê a
 **explicação de cada sinal em linguagem simples**.
 
+## Captura de tela
+
+![Captura de tela da interface do projeto](tests/visual/baseline-desktop.png)
+
 ## Como jogar
 
 1. **Inspecione as pistas** da vitrine (clique em "Inspecionar" em cada
