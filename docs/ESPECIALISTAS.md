@@ -40,3 +40,7 @@ arsenal/conhecimento citadas por departamento acima → decisões de
 preservar funcionalidade/identidade e corrigir só o reprovado →
 evidências executáveis no CI (qa-visual, suíte, lint/type, segurança)
 e screenshots olhados registrados no relatório do grupo 7.
+
+## Veredito ESP-20 em 2026-12-23 (frente RUNBOOK-B)
+
+ESP-20 PASSA em 2026-12-23: runbook generico substituido por roteiro especifico do vitrine-falsa, com sintomas de caso, pontuacao e placar local, comandos reais do package.json (mutation, console-check, perf-budget, teclado-check), mitigacao em casos.ts e engine.ts e limiar de 1% do docs/SLO.md. Evidencia: docs/RUNBOOK.md neste commit e CI do HEAD.
