@@ -131,7 +131,7 @@ export default function App() {
         <h1 className="letreiro font-display mt-2 text-5xl font-black uppercase leading-none text-papel-50 sm:text-6xl">
           Vitrine <span className="text-anuncio-500">Falsa</span>
         </h1>
-        <p className="mx-auto mt-4 max-w-2xl text-base text-papel-200 sm:text-lg">
+        <p className="intro-vitrine mx-auto mt-4 max-w-2xl text-base text-papel-200 sm:text-lg">
           A loja falsa copia a vitrine, compra anúncio patrocinado e só aceita Pix para a conta
           de um laranja. Você investiga <strong className="text-papel-50">{totalCasos()} casos</strong> de
           compras de Natal: inspecione as pistas, marque cada sinal e dê o veredito antes de
