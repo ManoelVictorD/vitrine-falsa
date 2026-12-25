@@ -62,6 +62,9 @@ describe('casos — integridade dos dados', () => {
       expect(caso.descontoPct).toBeLessThan(100);
       expect(caso.dominio).not.toContain(' ');
       expect(caso.dominio).toContain('.');
+      // Domínio é hostname exato, ancorado dos dois lados: nada de
+      // esquema, caminho ou host embutido em outro host.
+      expect(caso.dominio).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*(?:\.[a-z]{2,})+$/);
     }
   });
 

@@ -21,7 +21,10 @@ describe('App — interface do jogo', () => {
     render(<App />);
     await user.click(screen.getByRole('button', { name: /Começar a investigação/i }));
     expect(screen.getAllByText(/Caso 1 de 8/).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(new RegExp(CASOS[0].dominio.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).length).toBeGreaterThan(0);
+    // Texto exato, sem RegExp dinâmico a partir do domínio: um padrão sem
+    // âncoras casaria qualquer host que contivesse o domínio como trecho
+    // (alertas CodeQL js/regex/missing-regexp-anchor 17, 18 e 19).
+    expect(screen.getAllByText(`https://${CASOS[0].dominio}`).length).toBeGreaterThan(0);
     expect(screen.getAllByRole('button', { name: /Inspecionar:/ })).toHaveLength(5);
   });
 
@@ -29,7 +32,7 @@ describe('App — interface do jogo', () => {
     const user = userEvent.setup();
     render(<App />);
     await user.click(screen.getByRole('button', { name: /Começar a investigação/i }));
-    const veredito = screen.getByRole('button', { name: /É golpe — não comprar/i });
+    const veredito = screen.getByRole('button', { name: /É golpe, não comprar/i });
     expect(veredito).toBeDisabled();
     for (let i = 0; i < 3; i++) {
       await user.click(screen.getAllByRole('button', { name: /Inspecionar:/ })[0]);
@@ -51,7 +54,7 @@ describe('App — interface do jogo', () => {
     }
     await user.click(
       screen.getByRole('button', {
-        name: caso.veredito === 'golpe' ? /É golpe — não comprar/i : /Loja legítima/i,
+        name: caso.veredito === 'golpe' ? /É golpe, não comprar/i : /Loja legítima/i,
       }),
     );
     expect(screen.getAllByText(/Veredito certo/i).length).toBeGreaterThan(0);
@@ -76,7 +79,7 @@ describe('App — interface do jogo', () => {
       }
       await user.click(
         screen.getByRole('button', {
-          name: caso.veredito === 'golpe' ? /É golpe — não comprar/i : /Loja legítima/i,
+          name: caso.veredito === 'golpe' ? /É golpe, não comprar/i : /Loja legítima/i,
         }),
       );
       const proximo = screen.queryByRole('button', { name: /Próximo caso/i })

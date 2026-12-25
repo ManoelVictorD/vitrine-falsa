@@ -102,7 +102,7 @@ try {
         await page.getByRole('button', { name: /Sinal de golpe/ }).nth(i).click({ timeout: timeoutMs });
         await page.waitForTimeout(400);
       }
-      await page.getByRole('button', { name: /É golpe — não comprar/ }).click({ timeout: timeoutMs });
+      await page.getByRole('button', { name: /É golpe, não comprar/ }).click({ timeout: timeoutMs });
       await page.waitForTimeout(600);
       const revelacao = await page.getByText(/Veredito certo|Veredito errado/).count();
       if (revelacao === 0) {
