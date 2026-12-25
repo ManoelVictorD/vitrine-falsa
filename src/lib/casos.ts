@@ -67,23 +67,23 @@ export const CASOS: Caso[] = [
   {
     id: 'tenis-vetor',
     titulo: 'O tênis de corrida pela metade do preço',
-    produto: 'Tênis Vetor AirFlow Pro — edição Natal',
+    produto: 'Tênis Vetor AirFlow Pro, edição Natal',
     loja: 'Vetor Esporte Outlet',
     dominio: 'vetor-esporte-natal.com',
-    anuncio: 'Anúncio no feed: "Outlet de Natal Vetor — até 78% OFF, só hoje!"',
+    anuncio: 'Anúncio no feed: "Outlet de Natal Vetor, até 78% OFF, só hoje!"',
     patrocinado: true,
     precoDe: 'R$ 899,90',
     precoPor: 'R$ 197,90',
     descontoPct: 78,
     veredito: 'golpe',
     resumo:
-      'Loja falsa clássica de dezembro: copiou a vitrine da Vetor, comprou anúncio patrocinado para aparecer primeiro e só aceita Pix para a conta de uma pessoa física. Quem paga, nunca recebe o tênis — e o Pix, depois de enviado, quase nunca volta.',
+      'Loja falsa clássica de dezembro: copiou a vitrine da Vetor, comprou anúncio patrocinado para aparecer primeiro e só aceita Pix para a conta de uma pessoa física. Quem paga, nunca recebe o tênis, e o Pix, depois de enviado, quase nunca volta.',
     pistas: [
       {
         id: 'tenis-dominio', categoria: 'dominio', sinal: 'golpe',
         rotulo: 'Endereço: vetor-esporte-natal.com',
         detalhe: 'O site oficial da Vetor é vetor.com.br. Este endereço tem palavras a mais ("esporte-natal") e termina em .com, sem o .br da loja verdadeira.',
-        explicacao: 'Golpista copia a vitrine, mas não consegue copiar o endereço. Antes de comprar, confira o endereço letra por letra — ou entre pelo site oficial que você já conhece, nunca pelo anúncio.',
+        explicacao: 'Golpista copia a vitrine, mas não consegue copiar o endereço. Antes de comprar, confira o endereço letra por letra, ou entre pelo site oficial que você já conhece, nunca pelo anúncio.',
       },
       {
         id: 'tenis-preco', categoria: 'preco', sinal: 'golpe',
@@ -99,7 +99,7 @@ export const CASOS: Caso[] = [
       },
       {
         id: 'tenis-pix', categoria: 'pix', sinal: 'golpe',
-        rotulo: 'Pix para "J. C. M. — CPF ***.482.***-**"',
+        rotulo: 'Pix para "J. C. M. CPF ***.482.***-**"',
         detalhe: 'Na tela de confirmação do banco, quem recebe é uma pessoa física, não a loja. O nome não tem nada a ver com "Vetor".',
         explicacao: 'Este é o sinal mais importante: confira SEMPRE o nome de quem recebe o Pix antes de confirmar. Loja de verdade recebe no nome da empresa. Nome de pessoa desconhecida = conta laranja = golpe.',
       },
@@ -114,7 +114,7 @@ export const CASOS: Caso[] = [
   {
     id: 'livraria-papel-prosa',
     titulo: 'A livraria do bairro com promoção de Natal',
-    produto: 'Box "Crônicas do Brasil" — 4 volumes, capa dura',
+    produto: 'Box "Crônicas do Brasil", 4 volumes, capa dura',
     loja: 'Livraria Papel & Prosa',
     dominio: 'papeleprosa.com.br',
     anuncio: 'Você chegou pelo endereço que já conhecia, da compra do ano passado.',
@@ -124,7 +124,7 @@ export const CASOS: Caso[] = [
     descontoPct: 25,
     veredito: 'legitima',
     resumo:
-      'Loja legítima: endereço conhecido, desconto plausível, cartão funcionando, Pix no nome da empresa e CNPJ que confere. Nem toda promoção de Natal é golpe — o treino é separar uma coisa da outra.',
+      'Loja legítima: endereço conhecido, desconto plausível, cartão funcionando, Pix no nome da empresa e CNPJ que confere. Nem toda promoção de Natal é golpe, o treino é separar uma coisa da outra.',
     pistas: [
       {
         id: 'livro-dominio', categoria: 'dominio', sinal: 'ok',
@@ -136,7 +136,7 @@ export const CASOS: Caso[] = [
         id: 'livro-preco', categoria: 'preco', sinal: 'ok',
         rotulo: 'De R$ 239,90 por R$ 179,90 (25% OFF)',
         detalhe: 'Outras livrarias vendem o box entre R$ 189 e R$ 249. O desconto de Natal deixa o preço um pouco abaixo, sem absurdo.',
-        explicacao: 'Desconto de 20–30% no Natal é normal. O alarme toca quando o preço foge muito do que todo o mercado cobra.',
+        explicacao: 'Desconto de 20 a 30% no Natal é normal. O alarme toca quando o preço foge muito do que todo o mercado cobra.',
       },
       {
         id: 'livro-pagamento', categoria: 'pagamento', sinal: 'ok',
@@ -171,12 +171,12 @@ export const CASOS: Caso[] = [
     descontoPct: 63,
     veredito: 'golpe',
     resumo:
-      'Golpe completo: endereço estranho (.xyz), preço impossível, contagem regressiva que reinicia, só Pix e recebedor pessoa física. O anúncio patrocinado só garante que muita gente veja — não garante que a loja exista.',
+      'Golpe completo: endereço estranho (.xyz), preço impossível, contagem regressiva que reinicia, só Pix e recebedor pessoa física. O anúncio patrocinado só garante que muita gente veja, não garante que a loja exista.',
     pistas: [
       {
         id: 'fone-dominio', categoria: 'dominio', sinal: 'golpe',
         rotulo: 'Endereço termina em .xyz',
-        detalhe: 'fonemaxbrasil-ofertas.xyz — a fabricante vende em fonemax.com.br. Endereços .xyz são baratos e muito usados em golpe.',
+        detalhe: 'fonemaxbrasil-ofertas.xyz, a fabricante vende em fonemax.com.br. Endereços .xyz são baratos e muito usados em golpe.',
         explicacao: 'Anúncio patrocinado não é selo de confiança: qualquer um pode comprar anúncio, inclusive golpista. Confira o endereço, não a posição no feed.',
       },
       {
@@ -187,19 +187,19 @@ export const CASOS: Caso[] = [
       },
       {
         id: 'fone-pagamento', categoria: 'pagamento', sinal: 'golpe',
-        rotulo: 'Só Pix — cartão "temporariamente indisponível"',
+        rotulo: 'Só Pix, cartão "temporariamente indisponível"',
         detalhe: 'A única forma de pagamento é Pix à vista. Não há cartão nem boleto.',
         explicacao: 'Só Pix + preço bom demais = combinação clássica. Sem cartão, some a sua chance de contestar e recuperar o valor.',
       },
       {
         id: 'fone-pix', categoria: 'pix', sinal: 'golpe',
-        rotulo: 'Pix para "M. A. S. — CPF ***.917.***-**"',
+        rotulo: 'Pix para "M. A. S. CPF ***.917.***-**"',
         detalhe: 'O recebedor é uma pessoa física sem relação com a marca do celular.',
         explicacao: 'Conta laranja: a pessoa empresta (ou vende) a conta para o golpista receber. Se o nome do recebedor não é o da loja, pare na hora.',
       },
       {
         id: 'fone-empresa', categoria: 'empresa', sinal: 'golpe',
-        rotulo: 'Endereço da loja: "Av. Paulista, 1000 — sala 000"',
+        rotulo: 'Endereço da loja: "Av. Paulista, 1000, sala 000"',
         detalhe: 'O endereço é genérico e a "sala 000" não existe. Não há CNPJ no site.',
         explicacao: 'Endereço inventado e CNPJ ausente mostram que ninguém quer ser localizado. Loja de verdade se identifica.',
       },
@@ -208,7 +208,7 @@ export const CASOS: Caso[] = [
   {
     id: 'brinquedo-brincakids',
     titulo: 'O brinquedo que seu filho pediu ao Papai Noel',
-    produto: 'Robô Dançarino Turbo — brinquedo do momento',
+    produto: 'Robô Dançarino Turbo, brinquedo do momento',
     loja: 'BrincaKids Natal',
     dominio: 'brinca-kids-natal.com.br',
     anuncio: 'Anúncio patrocinado com a mesma foto e cores da loja BrincaKids conhecida.',
@@ -224,7 +224,7 @@ export const CASOS: Caso[] = [
         id: 'brinca-dominio', categoria: 'dominio', sinal: 'golpe',
         rotulo: 'Endereço: brinca-kids-natal.com.br',
         detalhe: 'A loja verdadeira é brincakids.com.br (tudo junto, sem "-natal"). Este endereço imita o nome com hífens e palavra da época.',
-        explicacao: 'A vitrine se copia em minutos; o endereço, não. Compare o endereço com o oficial — hífen e palavra a mais são o disfarce mais comum.',
+        explicacao: 'A vitrine se copia em minutos; o endereço, não. Compare o endereço com o oficial, hífen e palavra a mais são o disfarce mais comum.',
       },
       {
         id: 'brinca-avaliacoes', categoria: 'avaliacoes', sinal: 'golpe',
@@ -241,7 +241,7 @@ export const CASOS: Caso[] = [
       {
         id: 'brinca-entrega', categoria: 'entrega', sinal: 'golpe',
         rotulo: 'Entrega em "até 45 dias úteis" (letra miúda)',
-        detalhe: 'A promessa grande é "chega antes do Natal", mas o prazo escondido no rodapé é de 45 dias úteis — fevereiro.',
+        detalhe: 'A promessa grande é "chega antes do Natal", mas o prazo escondido no rodapé é de 45 dias úteis, fevereiro.',
         explicacao: 'Prazo gigante escondido dá tempo para o golpista sumir com o dinheiro antes de você perceber que nada vem. Leia o prazo real, não o banner.',
       },
       {
@@ -255,7 +255,7 @@ export const CASOS: Caso[] = [
   {
     id: 'ceramica-serra',
     titulo: 'A cerâmica artesanal em queima de estoque',
-    produto: 'Jogo de jantar artesanal — 12 peças pintadas à mão',
+    produto: 'Jogo de jantar artesanal, 12 peças pintadas à mão',
     loja: 'Cerâmica da Serra',
     dominio: 'ceramicadaserra.com.br',
     anuncio: 'Indicação de uma amiga que já comprou duas vezes.',
@@ -265,7 +265,7 @@ export const CASOS: Caso[] = [
     descontoPct: 40,
     veredito: 'legitima',
     resumo:
-      'Parece suspeita à primeira vista (loja pequena, 40% OFF), mas tudo confere: CNPJ ativo, endereço real, cartão funcionando, Pix no nome da loja e avaliações com anos de história. Desconto sozinho não condena ninguém — o conjunto é que decide.',
+      'Parece suspeita à primeira vista (loja pequena, 40% OFF), mas tudo confere: CNPJ ativo, endereço real, cartão funcionando, Pix no nome da loja e avaliações com anos de história. Desconto sozinho não condena ninguém, o conjunto é que decide.',
     pistas: [
       {
         id: 'ceramica-preco', categoria: 'preco', sinal: 'ok',
@@ -302,7 +302,7 @@ export const CASOS: Caso[] = [
   {
     id: 'perfume-beleza',
     titulo: 'O perfume importado com "desconto de funcionário"',
-    produto: 'Perfume importado 100 ml — frasco lacrado',
+    produto: 'Perfume importado 100 ml, frasco lacrado',
     loja: 'Beleza Pura Outlet',
     dominio: 'belezapura-outlet.com',
     anuncio: 'Mensagem encaminhada no grupo da família: "link de funcionário, metade do preço!"',
@@ -323,12 +323,12 @@ export const CASOS: Caso[] = [
       {
         id: 'perfume-cartao', categoria: 'pagamento', sinal: 'golpe',
         rotulo: 'Cartão "recusado pela operadora" sempre',
-        detalhe: 'Três cartões diferentes, três recusas idênticas — e a tela sugere Pix com mais 15% de desconto.',
+        detalhe: 'Três cartões diferentes, três recusas idênticas, e a tela sugere Pix com mais 15% de desconto.',
         explicacao: 'Recusa repetida com empurrão para o Pix é roteiro de golpe. O objetivo é tirar você do pagamento que dá para contestar.',
       },
       {
         id: 'perfume-pix', categoria: 'pix', sinal: 'golpe',
-        rotulo: 'Pix para "R. T. L. — CPF ***.203.***-**"',
+        rotulo: 'Pix para "R. T. L. CPF ***.203.***-**"',
         detalhe: 'Recebedor pessoa física, sem relação com a loja de cosméticos.',
         explicacao: 'De novo ele: o nome do recebedor. É a conferência de 5 segundos que evita o prejuízo inteiro.',
       },
@@ -336,7 +336,7 @@ export const CASOS: Caso[] = [
         id: 'perfume-empresa', categoria: 'empresa', sinal: 'golpe',
         rotulo: 'Sem SAC, sem e-mail, só um formulário',
         detalhe: 'Não há telefone, e-mail nem endereço. O formulário de contato não retorna nada.',
-        explicacao: 'Sem canal de atendimento, não há para quem reclamar depois. Loja de verdade quer ser encontrada — antes e depois da compra.',
+        explicacao: 'Sem canal de atendimento, não há para quem reclamar depois. Loja de verdade quer ser encontrada, antes e depois da compra.',
       },
       {
         id: 'perfume-preco', categoria: 'preco', sinal: 'ok',
@@ -349,17 +349,17 @@ export const CASOS: Caso[] = [
   {
     id: 'tv-grande',
     titulo: 'A TV de 55 polegadas para a final de ano',
-    produto: 'Smart TV 55" 4K — modelo 2026',
+    produto: 'Smart TV 55" 4K, modelo 2026',
     loja: 'MegaEletro Ofertas',
     dominio: 'megaeletro-ofertas.com.br',
-    anuncio: 'Anúncio patrocinado no topo da busca: "TV 55 4K por R$ 1.399 — só no Pix"',
+    anuncio: 'Anúncio patrocinado no topo da busca: "TV 55 4K por R$ 1.399, só no Pix"',
     patrocinado: true,
     precoDe: 'R$ 3.899,00',
     precoPor: 'R$ 1.399,00',
     descontoPct: 64,
     veredito: 'golpe',
     resumo:
-      'Aparecer no topo da busca não significa ser a loja verdadeira — significa que alguém pagou pelo anúncio. Endereço criado há poucos dias, preço impossível, garantia "vitalícia" e Pix para laranja fecham o retrato.',
+      'Aparecer no topo da busca não significa ser a loja verdadeira, significa que alguém pagou pelo anúncio. Endereço criado há poucos dias, preço impossível, garantia "vitalícia" e Pix para laranja fecham o retrato.',
     pistas: [
       {
         id: 'tv-dominio', categoria: 'dominio', sinal: 'golpe',
@@ -376,7 +376,7 @@ export const CASOS: Caso[] = [
       {
         id: 'tv-entrega', categoria: 'entrega', sinal: 'golpe',
         rotulo: '"Garantia vitalícia" e troca sem perguntas',
-        detalhe: 'A garantia prometida é maior que a da própria fabricante (1 ano) — e não há documento nenhum explicando como acionar.',
+        detalhe: 'A garantia prometida é maior que a da própria fabricante (1 ano), e não há documento nenhum explicando como acionar.',
         explicacao: 'Promessa boa demais também é isca. Garantia de verdade tem prazo, documento e canal para acionar.',
       },
       {
@@ -387,7 +387,7 @@ export const CASOS: Caso[] = [
       },
       {
         id: 'tv-pix', categoria: 'pix', sinal: 'golpe',
-        rotulo: 'Pix para "F. G. P. — CPF ***.655.***-**"',
+        rotulo: 'Pix para "F. G. P. CPF ***.655.***-**"',
         detalhe: 'Recebedor pessoa física para uma compra de R$ 1.399 numa "loja" de eletrodomésticos.',
         explicacao: 'Valor alto + recebedor pessoa física = pare. Nenhuma loja de eletro recebe TV no CPF de um desconhecido.',
       },
@@ -396,10 +396,10 @@ export const CASOS: Caso[] = [
   {
     id: 'cesta-natal',
     titulo: 'A cesta de Natal do "mercado"',
-    produto: 'Cesta de Natal Premium — 32 itens',
+    produto: 'Cesta de Natal Premium, 32 itens',
     loja: 'Mercado Bom Preço Natal',
     dominio: 'bompreco-natal2026.com',
-    anuncio: 'Anúncio patrocinado: "Cesta Premium de R$ 499 por R$ 149 — entregue na sua casa"',
+    anuncio: 'Anúncio patrocinado: "Cesta Premium de R$ 499 por R$ 149, entregue na sua casa"',
     patrocinado: true,
     precoDe: 'R$ 499,00',
     precoPor: 'R$ 149,00',
@@ -411,7 +411,7 @@ export const CASOS: Caso[] = [
       {
         id: 'cesta-dominio', categoria: 'dominio', sinal: 'golpe',
         rotulo: 'Endereço: bompreco-natal2026.com',
-        detalhe: 'O mercado verdadeiro é mercadobompreco.com.br. Este endereço junta o nome com "natal2026" — feito para durar um mês.',
+        detalhe: 'O mercado verdadeiro é mercadobompreco.com.br. Este endereço junta o nome com "natal2026", feito para durar um mês.',
         explicacao: 'Endereço com nome da época ("natal2026", "blackfriday") é descartável por desenho: nasce para a temporada e some com o dinheiro.',
       },
       {
@@ -428,7 +428,7 @@ export const CASOS: Caso[] = [
       },
       {
         id: 'cesta-pix', categoria: 'pix', sinal: 'golpe',
-        rotulo: 'Pix para "A. B. C. — CPF ***.118.***-**"',
+        rotulo: 'Pix para "A. B. C. CPF ***.118.***-**"',
         detalhe: 'O recebedor não é o mercado, não é a padaria do CNPJ: é uma pessoa física desconhecida.',
         explicacao: 'Três nomes diferentes (loja, CNPJ, recebedor) é a assinatura do golpe. Numa compra legítima, os três são a mesma empresa.',
       },
@@ -436,7 +436,7 @@ export const CASOS: Caso[] = [
         id: 'cesta-preco', categoria: 'preco', sinal: 'golpe',
         rotulo: 'Cesta de 32 itens por R$ 149 (70% OFF)',
         detalhe: 'Só o panetone e o vinho da foto já custam mais que R$ 149 no mercado. A conta não fecha.',
-        explicacao: 'Some os itens: se o conteúdo vale mais que o preço cobrado, alguém está pagando a diferença — e esse alguém é a próxima vítima.',
+        explicacao: 'Some os itens: se o conteúdo vale mais que o preço cobrado, alguém está pagando a diferença, e esse alguém é a próxima vítima.',
       },
     ],
   },
@@ -461,7 +461,7 @@ export const GUIA_SINAIS: SinalGuia[] = [
     categoria: 'preco',
     titulo: 'Desconto bom demais é isca',
     comoConferir:
-      'Compare o preço com outras lojas. Promoção de Natal de verdade gira em torno de 20–40%. Preço muito abaixo de todo o mercado, sem motivo claro, é o anzol — não a oportunidade.',
+      'Compare o preço com outras lojas. Promoção de Natal de verdade gira em torno de 20 a 40%. Preço muito abaixo de todo o mercado, sem motivo claro, é o anzol, não a oportunidade.',
     frase: 'Se só uma loja tem o preço milagroso, o milagre é a isca.',
   },
   {
@@ -482,7 +482,7 @@ export const GUIA_SINAIS: SinalGuia[] = [
     categoria: 'empresa',
     titulo: 'Empresa de verdade se identifica',
     comoConferir:
-      'Procure CNPJ, endereço e contato no rodapé — e confira se o CNPJ é mesmo da loja (nome e atividade) na consulta gratuita da Receita. CNPJ copiado de outra empresa é truque comum.',
+      'Procure CNPJ, endereço e contato no rodapé, e confira se o CNPJ é mesmo da loja (nome e atividade) na consulta gratuita da Receita. CNPJ copiado de outra empresa é truque comum.',
     frase: 'Quem não quer ser encontrado depois não entrega antes.',
   },
   {
@@ -496,7 +496,7 @@ export const GUIA_SINAIS: SinalGuia[] = [
     categoria: 'pressao',
     titulo: 'Urgência fabricada é ferramenta do golpe',
     comoConferir:
-      'Relógio que reinicia, "restam 3 unidades", "fulano acabou de comprar": tudo para você pagar sem conferir. Atualize a página — se o relógio volta, é encenação.',
+      'Relógio que reinicia, "restam 3 unidades", "fulano acabou de comprar": tudo para você pagar sem conferir. Atualize a página, se o relógio volta, é encenação.',
     frase: 'Loja séria não precisa que você compre sem pensar.',
   },
   {
@@ -510,27 +510,27 @@ export const GUIA_SINAIS: SinalGuia[] = [
 
 export const FONTES: { titulo: string; detalhe: string }[] = [
   {
-    titulo: 'CNDL / SPC Brasil — Natal 2026',
+    titulo: 'CNDL / SPC Brasil, Natal 2026',
     detalhe:
-      'Projeção de R$ 82,9 bilhões em vendas no Natal de 2026, com o Pix como meio de pagamento de 51% dos consumidores. É esse volume — e essa pressa — que a loja falsa explora. (Análise de mercado do programa, 12/12/2026.)',
+      'Projeção de R$ 82,9 bilhões em vendas no Natal de 2026, com o Pix como meio de pagamento de 51% dos consumidores. É esse volume, e essa pressa, que a loja falsa explora. (Análise de mercado do programa, 12/12/2026.)',
   },
   {
-    titulo: 'Banco Central — segurança no Pix',
+    titulo: 'Banco Central, segurança no Pix',
     detalhe:
       'Orientações oficiais: confira sempre os dados de quem recebe antes de confirmar; o Pix é instantâneo e a devolução depende de mecanismos específicos (MED), sem garantia de recuperação.',
   },
   {
-    titulo: 'Febraban — dicas contra golpes em compras online',
+    titulo: 'Febraban, dicas contra golpes em compras online',
     detalhe:
       'Desconfie de preços muito abaixo do mercado, confira o endereço do site, evite links recebidos por mensagem e prefira meios de pagamento que permitam contestação.',
   },
   {
-    titulo: 'Procon-SP — lista "Evite esses sites"',
+    titulo: 'Procon-SP, lista "Evite esses sites"',
     detalhe:
-      'Relação pública de sites de comércio eletrônico que devem ser evitados por reclamações de consumidores — consulta gratuita antes de comprar em loja desconhecida.',
+      'Relação pública de sites de comércio eletrônico que devem ser evitados por reclamações de consumidores, consulta gratuita antes de comprar em loja desconhecida.',
   },
   {
-    titulo: 'Receita Federal — consulta de CNPJ',
+    titulo: 'Receita Federal, consulta de CNPJ',
     detalhe:
       'Consulta gratuita e pública para confirmar se o CNPJ do rodapé pertence mesmo à loja (nome empresarial e atividade econômica).',
   },

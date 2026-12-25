@@ -219,7 +219,7 @@ export function tituloFinal(estado: EstadoJogo): string {
   if (certos >= total - 1) return 'Investigador de vitrine: quase impecável.';
   if (certos >= Math.ceil(total / 2)) return 'Comprador esperto: você já separa a maioria dos golpes.';
   if (certos >= 2) return 'Em treinamento: os sinais já começaram a aparecer.';
-  return 'Primeira ronda: agora você conhece os sinais — a próxima compra é outra história.';
+  return 'Primeira ronda: agora você conhece os sinais, a próxima compra é outra história.';
 }
 
 /** Fração do caminho (casos concluídos / total), para a barra de progresso. */

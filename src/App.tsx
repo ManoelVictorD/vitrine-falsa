@@ -98,7 +98,7 @@ export default function App() {
 
   function salvarRecorde() {
     if (!nome.trim()) {
-      setErroNome('Escreva seu nome para salvar o recorde — ou investigue de novo sem salvar.');
+      setErroNome('Escreva seu nome para salvar o recorde, ou investigue de novo sem salvar.');
       return;
     }
     setErroNome('');
@@ -169,10 +169,10 @@ export default function App() {
                 <li><strong>Inspecione as pistas</strong> de cada loja: endereço do site, desconto, pagamento, quem recebe o Pix, empresa, avaliações…</li>
                 <li><strong>Marque cada pista</strong>: é <em>sinal de golpe</em> ou <em>parece normal</em>? Pista certa vale 20 pontos.</li>
                 <li>Com pelo menos {MIN_PISTAS_PARA_VEREDITO} pistas marcadas, <strong>dê o veredito</strong>: golpe (não comprar) ou loja legítima (pode comprar). Veredito certo vale 100 pontos, com bônus por acertos seguidos.</li>
-                <li>Na revelação, <strong>cada sinal é explicado em linguagem simples</strong> — é o que você leva para a compra de verdade.</li>
+                <li>Na revelação, <strong>cada sinal é explicado em linguagem simples</strong>, é o que você leva para a compra de verdade.</li>
               </ol>
               <p className="mt-4 rounded-xl bg-papel-100 p-4 text-sm leading-relaxed">
-                Atenção: nem toda loja do jogo é golpe. Duas são legítimas — inclusive uma que
+                Atenção: nem toda loja do jogo é golpe. Duas são legítimas, inclusive uma que
                 parece suspeita à primeira vista. Todas as lojas são fictícias; os golpes, não.
               </p>
               <button
@@ -287,7 +287,7 @@ export default function App() {
                   if (!c) return null;
                   return (
                     <li key={r.casoId} className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white px-4 py-2.5 text-sm">
-                      <span><strong>{c.loja}</strong> — era {c.veredito === 'golpe' ? 'golpe' : 'legítima'}</span>
+                      <span><strong>{c.loja}</strong>, era {c.veredito === 'golpe' ? 'golpe' : 'legítima'}</span>
                       <span className={r.vereditoCerto ? 'font-bold text-seguro-700' : 'font-bold text-anuncio-600'}>
                         {r.vereditoCerto ? '✓ você acertou' : '✗ você errou'} · {r.pontosCaso} pts
                       </span>
@@ -321,7 +321,7 @@ export default function App() {
                   </button>
                 </form>
               ) : (
-                <p className="mt-6 text-center font-bold text-seguro-700">Recorde salvo — veja na aba Recordes.</p>
+                <p className="mt-6 text-center font-bold text-seguro-700">Recorde salvo, veja na aba Recordes.</p>
               )}
               {erroNome && !salvo && (
                 <p role="alert" className="mt-3 text-center text-sm font-bold text-anuncio-600">{erroNome}</p>
@@ -343,7 +343,7 @@ export default function App() {
         <main className="mt-8">
           <h2 className="font-display text-center text-3xl font-black uppercase">Guia dos sinais</h2>
           <p className="mx-auto mt-2 max-w-2xl text-center text-papel-200">
-            Os 8 sinais que separam a vitrine verdadeira da falsa — para consultar antes de
+            Os 8 sinais que separam a vitrine verdadeira da falsa, para consultar antes de
             qualquer compra, não só no jogo.
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -368,7 +368,7 @@ export default function App() {
           <h2 className="font-display text-2xl font-black uppercase">Recordes neste aparelho</h2>
           {placar.length === 0 ? (
             <p className="mt-4 text-noite-800">
-              Nenhum recorde ainda. Termine uma investigação e salve seu nome — o placar fica só
+              Nenhum recorde ainda. Termine uma investigação e salve seu nome, o placar fica só
               no seu navegador, sem conta e sem servidor.
             </p>
           ) : (
@@ -423,7 +423,7 @@ export default function App() {
 
       <footer className="mt-12 text-center text-sm text-papel-200">
         <p>
-          Vitrine Falsa — jogo educativo, gratuito e de código aberto (MIT). Sem conta, sem
+          Vitrine Falsa, jogo educativo, gratuito e de código aberto (MIT). Sem conta, sem
           rastreamento: o placar fica no seu aparelho.
         </p>
       </footer>
@@ -475,7 +475,7 @@ function Investigacao({
       <h3 className="font-display text-lg font-extrabold uppercase">Pistas da vitrine</h3>
       <p className="mt-1 text-sm text-noite-700">
         Inspecione cada pista e marque: sinal de golpe ou parece normal? ({classificadas} de{' '}
-        {caso.pistas.length} marcadas — mínimo {MIN_PISTAS_PARA_VEREDITO} para o veredito)
+        {caso.pistas.length} marcadas, mínimo {MIN_PISTAS_PARA_VEREDITO} para o veredito)
       </p>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">
         {caso.pistas.map((pista) => {
@@ -540,7 +540,7 @@ function Investigacao({
         <p className="mt-1 text-sm text-papel-200">
           {pode
             ? 'Você já tem pistas suficientes. Vai pagar ou vai fugir?'
-            : `Marque pelo menos ${MIN_PISTAS_PARA_VEREDITO} pistas antes de decidir — investigar antes de pagar é exatamente o hábito que o jogo treina.`}
+            : `Marque pelo menos ${MIN_PISTAS_PARA_VEREDITO} pistas antes de decidir, investigar antes de pagar é exatamente o hábito que o jogo treina.`}
         </p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <button
@@ -549,7 +549,7 @@ function Investigacao({
             onClick={() => onVeredito('golpe')}
             className="rounded-full bg-anuncio-600 px-6 py-4 font-display text-base font-black uppercase tracking-wide text-white hover:bg-anuncio-500 disabled:cursor-not-allowed disabled:opacity-40"
           >
-            🚫 É golpe — não comprar
+            🚫 É golpe, não comprar
           </button>
           <button
             type="button"
@@ -557,7 +557,7 @@ function Investigacao({
             onClick={() => onVeredito('legitima')}
             className="rounded-full bg-seguro-500 px-6 py-4 font-display text-base font-black uppercase tracking-wide text-noite-950 hover:bg-seguro-100 disabled:cursor-not-allowed disabled:opacity-40"
           >
-            🛒 Loja legítima — pode comprar
+            🛒 Loja legítima, pode comprar
           </button>
         </div>
       </div>
@@ -591,7 +591,7 @@ function Revelacao({
         role="status"
       >
         <p className="font-display text-2xl font-black uppercase">
-          {resultado.vereditoCerto ? '✓ Veredito certo' : '✗ Veredito errado'} —{' '}
+          {resultado.vereditoCerto ? '✓ Veredito certo' : '✗ Veredito errado'}, {' '}
           {caso.veredito === 'golpe' ? 'era golpe' : 'era loja legítima'}
         </p>
         <p className="mt-2 leading-relaxed">{caso.resumo}</p>
