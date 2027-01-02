@@ -42,6 +42,12 @@ export default function App() {
   const [anuncio, setAnuncio] = useState('');
   const tituloRef = useRef<HTMLHeadingElement>(null);
 
+  // Titulo da pagina acompanha a aba aberta (WCAG 2.4.2), sem placar.
+  useEffect(() => {
+    const rotulo = ABAS.find((a) => a.id === aba)?.rotulo ?? 'Jogar';
+    document.title = rotulo + ' | Vitrine Falsa: o jogo de investigação da compra de Natal';
+  }, [aba]);
+
   // Cronômetro da investigação (conta para cima: sem pressão, o treino
   // é olhar com calma — o contrário do que o golpe quer).
   useEffect(() => {

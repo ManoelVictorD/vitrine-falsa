@@ -68,3 +68,28 @@ parar e nao vazar nada de quem joga.
 - ESP-14: PASSA. O teste novo executa criarJogo, comecar repetido,
   pista inexistente e veredito antes do minimo, com o inventario de
   instrucoes declarado no topo do arquivo.
+
+## ESP-15 a ESP-21 (2027-01-02)
+
+Passada de aplicacao das sete praticas da fila de elevacao sobre o
+HEAD base 30503636428482f3bf8e51cec543201053423a1a. Matriz da celula
+por celula, com N/A nomeado pela superficie buscada no codigo:
+
+- ESP-15: N/A. O jogo e texto, cor e forma; nenhum img de conteudo na
+  tela, e o raster presente e baseline visual de teste. O img do fuzz
+  e carga adversarial, nao imagem servida.
+- ESP-16: PASSA, aplicado nesta passada. O titulo da pagina agora
+  acompanha a aba aberta entre Jogar, Guia dos sinais, Recordes e
+  Fontes, sem placar, sem nome de jogador e sem caso investigado.
+- ESP-17: PASSA. O goto da QA visual que devolvia null em silencio
+  passou a avisar com nome no terminal; check-links justificado e o
+  catch do console-check ja tinha motivo no lugar.
+- ESP-18: PASSA. .env.example novo com CHROME_PATH,
+  CHROMIUM_EXECUTABLE, FUZZ_RUNS, QA_VISUAL_SHOTS e ESP14_ROOT, mais CI
+  e GITHUB_TOKEN, tudo sem valor real; .gitignore ja protegia .env.
+- ESP-19: PASSA. dependency-review apenas em pull_request,
+  fail-on-severity high, action por SHA completo no ci.yml relido.
+- ESP-20: PASSA. Criterio de chamado proprio em docs/SLO.md para o dia
+  em que o jogo ensinar o sinal errado.
+- ESP-21: N/A. Casos ficticios pontuados por regra deterministica de
+  pistas; nenhum modelo aprende com o placar de quem joga.

@@ -20,3 +20,12 @@ Exercicio: os testes do motor rodam sem nenhuma imagem e provam o
 fluxo inteiro; a volta ao visual completo acontece no proximo
 carregamento bem-sucedido. Chave rapida: reduzir movimento nas
 preferencias do sistema ja corta a animacao sem tocar no jogo.
+
+## Quando chamar uma pessoa (ESP-20, 2027-01-02)
+
+Chama uma pessoa quando uma pista ou o veredito do jogo passa a
+ensinar o contrario do sinal real de golpe, por exemplo tratando Pix
+para laranja como detalhe menor, porque o treino errado sai daqui
+para a compra de verdade. Jogo que nao abre na vespera de Natal
+tambem chama. Erro de placar local ou recorde que nao salva espera a
+proxima rodada sem acordar ninguem.
