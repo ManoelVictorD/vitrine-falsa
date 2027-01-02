@@ -7,3 +7,16 @@
 - **Recuperação:** rollback pela release anterior (docs/ROLLBACK.md);
   dado local do usuário não é tocado pela recuperação.
 - **Revisão:** SLO e orçamento revistos a cada rotação de especialistas.
+
+## Degradacao graciosa com resultado parcial (2027-01-02, ESP-10)
+
+O jogo de investigacao nao pode parar no meio do caso. Gatilho:
+fonte ou imagem da vitrine que nao baixa, ou aparelho lento com
+animacao pesada. Modo degradado aceito: o caso continua jogavel com
+texto e pistas completas, sem a camada visual decorativa, e a
+pontuacao segue a mesma regra. O parcial aparece como aviso discreto
+de modo leve, nunca como pista escondida nem caso encurtado.
+Exercicio: os testes do motor rodam sem nenhuma imagem e provam o
+fluxo inteiro; a volta ao visual completo acontece no proximo
+carregamento bem-sucedido. Chave rapida: reduzir movimento nas
+preferencias do sistema ja corta a animacao sem tocar no jogo.

@@ -44,3 +44,27 @@ e screenshots olhados registrados no relatório do grupo 7.
 ## Veredito ESP-20 em 2026-12-23 (frente RUNBOOK-B)
 
 ESP-20 PASSA em 2026-12-23: runbook generico substituido por roteiro especifico do vitrine-falsa, com sintomas de caso, pontuacao e placar local, comandos reais do package.json (mutation, console-check, perf-budget, teclado-check), mitigacao em casos.ts e engine.ts e limiar de 1% do docs/SLO.md. Evidencia: docs/RUNBOOK.md neste commit e CI do HEAD.
+
+## ESP-08 a ESP-14 em 2027-01-02, Vitrine Falsa
+
+Base conferida antes da edicao: 7c81fd7af27e227227579e7c6ad9c5a107fbbc99. Jogo de
+investigacao sobre loja falsa: a regua foi o motor de casos nao
+parar e nao vazar nada de quem joga.
+
+- ESP-08: N/A nomeado. Sem Electron e sem download de arquivo; o
+  jogo roda na pagina publicada.
+- ESP-09: N/A nomeado. Nenhum dispositivo fisico faz parte do jogo.
+- ESP-10: PASSA. O SLO registra o modo leve: sem imagem nem
+  animacao o caso segue inteiro, com a mesma pontuacao e aviso
+  discreto de parcial.
+- ESP-11: N/A nomeado. Nao existe login; progresso e local e nenhum
+  identificador de sessao e emitido.
+- ESP-12: PASSA. Execucao so com react, react-dom e as fontes
+  Archivo e Work Sans do Fontsource, versoes presas no lockfile,
+  dependabot ativo e socket.yml vigiando pacote novo. Nenhuma
+  biblioteca de seguranca caseira substitui componente consagrado.
+- ESP-13: N/A nomeado. O jogo nao coleta dado pessoal; casos sao
+  ficticios e o placar nao sai do navegador.
+- ESP-14: PASSA. O teste novo executa criarJogo, comecar repetido,
+  pista inexistente e veredito antes do minimo, com o inventario de
+  instrucoes declarado no topo do arquivo.
